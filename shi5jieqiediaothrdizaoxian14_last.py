@@ -9,7 +9,7 @@ from openpyxl.utils import get_column_letter
 import tkinter as tk
 from tkinter import ttk, messagebox, filedialog
 
-# 获取当前运行环境的路径gg
+# 获取当前运行环境的路径ggg
 def get_app_path():
     """获取应用程序的根路径，支持直接运行和打包后的exe"""
     if getattr(sys, 'frozen', False):
